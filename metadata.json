@@ -1,0 +1,5 @@
+{
+  "name": "Utopic Time Tracker",
+  "description": "A professional time tracking tool with an Excel-inspired aesthetic, featuring automated cost calculation and persistent storage.",
+  "requestFramePermissions": []
+}
